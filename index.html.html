@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praveenkarthik Rajendran — Senior UI/UX Designer & Engineering Lead</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Open Sans & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Open Sans"', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    colors: {
+                        brand: '#4F46E5',
+                        brandBright: '#6366F1',
+                        violetGlow: '#8B5CF6',
+                        deepSlate: '#090D16',
+                        darkSurface: '#111827',
+                        darkCard: '#161F33',
+                    },
+                    keyframes: {
+                        floatSlow: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-8px)' },
+                        }
+                    },
+                    animation: {
+                        floatSlow: 'floatSlow 6s ease-in-out infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .aurora-bg {
+            background-image:
+                radial-gradient(at 15% 15%, rgba(79, 70, 229, 0.14) 0px, transparent 50%),
+                radial-gradient(at 85% 20%, rgba(139, 92, 246, 0.14) 0px, transparent 50%),
+                radial-gradient(at 50% 90%, rgba(14, 165, 233, 0.08) 0px, transparent 55%);
+        }
+        html.dark .aurora-bg {
+            background-image:
+                radial-gradient(at 15% 15%, rgba(99, 102, 241, 0.22) 0px, transparent 50%),
+                radial-gradient(at 85% 20%, rgba(139, 92, 246, 0.18) 0px, transparent 50%),
+                radial-gradient(at 50% 90%, rgba(6, 182, 212, 0.10) 0px, transparent 55%);
+        }
+        .glass-panel {
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+    </style>
+</head>
+<body class="bg-[#F8FAFC] text-slate-900 dark:bg-deepSlate dark:text-slate-100 aurora-bg antialiased selection:bg-brand selection:text-white transition-colors duration-300 overflow-x-hidden">
+
+    <!-- Floating Glass Navigation -->
+    <header class="sticky top-3 z-40 px-4">
+        <div class="max-w-7xl mx-auto rounded-2xl glass-panel bg-white/80 dark:bg-darkSurface/80 border border-slate-200/80 dark:border-white/10 px-4 sm:px-6 h-16 flex items-center justify-between shadow-lg shadow-slate-900/5">
+            <!-- Brand Identity -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand via-brandBright to-violetGlow flex items-center justify-center text-white font-extrabold text-sm shadow-md shadow-brand/30 group-hover:scale-105 transition-transform">
+                    PR
+                </div>
+                <div>
+                    <div class="font-bold text-sm sm:text-base tracking-tight text-slate-900 dark:text-white leading-none">
+                        Praveenkarthik Rajendran
+                    </div>
+                    <div class="text-[11px] font-mono text-brand dark:text-indigo-400 mt-1">
+                        UI/UX Designer & Engineering Lead
+                    </div>
+                </div>
+            </a>
+
+            <!-- Navigation -->
+            <nav class="hidden md:flex items-center gap-7 text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-300">
+                <a href="#showcase" class="hover:text-brand dark:hover:text-indigo-400 transition-colors">Showcase</a>
+                <a href="#workflow" class="hover:text-brand dark:hover:text-indigo-400 transition-colors">UX & Engineering</a>
+                <a href="#experience" class="hover:text-brand dark:hover:text-indigo-400 transition-colors">Experience</a>
+                <a href="#skills" class="hover:text-brand dark:hover:text-indigo-400 transition-colors">Skills & Certs</a>
+            </nav>
+
+            <!-- Right Actions -->
+            <div class="flex items-center gap-2.5">
+                <button id="themeToggle" aria-label="Toggle Theme" class="p-2.5 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 hover:border-brand transition-colors">
+                    <i data-lucide="sun" class="w-4 h-4 hidden dark:block text-amber-300"></i>
+                    <i data-lucide="moon" class="w-4 h-4 block dark:hidden text-slate-700"></i>
+                </button>
+                <a href="#contact" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-brand to-violetGlow text-white font-semibold text-xs shadow-md shadow-brand/25 hover:opacity-95 transition-opacity">
+                    Get in Touch
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-14 pb-20 space-y-20 sm:space-y-24">
+
+        <!-- HERO: HIGH-IMPACT FIRST-SIGHT SHOWCASE -->
+        <section class="relative">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                <!-- Left Pitch -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-white dark:bg-darkCard border border-indigo-500/25 shadow-sm text-xs font-semibold text-brand dark:text-indigo-300">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+                        <span>8 Years Experience • Chennai, Tamil Nadu</span>
+                        <span class="text-slate-300 dark:text-slate-600">•</span>
+                        <span class="font-mono text-[11px]">UI/UX + FRONTEND LEAD</span>
+                    </div>
+
+                    <h1 class="font-extrabold text-4xl sm:text-5xl lg:text-[56px] tracking-tight leading-[1.08] text-slate-900 dark:text-white">
+                        Crafting <span class="bg-gradient-to-r from-brand via-brandBright to-violetGlow bg-clip-text text-transparent">intuitive digital experiences</span> with full-stack design & engineering clarity.
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
+                        I’m <strong>Praveenkarthik Rajendran</strong>, a UI/UX Designer & Engineering Lead with 8 years of experience turning enterprise B2B, eCommerce, and business applications into seamless, responsive products across <strong>Figma, React, Angular, Bootstrap, and Oracle APEX</strong>.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-3.5 pt-2">
+                        <a href="#showcase" class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-brand to-violetGlow text-white font-bold text-sm shadow-lg shadow-brand/30 hover:scale-[1.02] transition-transform flex items-center gap-2">
+                            <span>View Featured Work</span>
+                            <i data-lucide="sparkles" class="w-4 h-4"></i>
+                        </a>
+                        <button onclick="copyContact('praveenkarthik05@gmail.com', 'Email')" class="px-5 py-3.5 rounded-2xl bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10 hover:border-brand font-mono text-xs sm:text-sm transition-colors flex items-center gap-2 shadow-sm">
+                            <i data-lucide="mail" class="w-4 h-4 text-brand dark:text-indigo-400"></i>
+                            <span>praveenkarthik05@gmail.com</span>
+                        </button>
+                        <a href="https://linkedin.com/in/praveenkarthikrajendran05" target="_blank" rel="noopener noreferrer" class="px-4 py-3.5 rounded-2xl bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10 hover:border-brand font-semibold text-xs sm:text-sm transition-colors flex items-center gap-1.5 shadow-sm">
+                            <span>LinkedIn</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4 text-brand dark:text-indigo-400"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Floating Visual UI Card Stack -->
+                <div class="lg:col-span-5 relative animate-floatSlow">
+                    <div class="rounded-3xl bg-white dark:bg-darkCard border border-slate-200/90 dark:border-white/10 p-6 sm:p-7 shadow-2xl shadow-indigo-950/10 dark:shadow-black/50 space-y-5">
+                        <div class="flex items-center justify-between border-b border-slate-100 dark:border-white/10 pb-4">
+                            <div class="flex items-center gap-2">
+                                <span class="w-3 h-3 rounded-full bg-rose-400"></span>
+                                <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+                                <span class="w-3 h-3 rounded-full bg-emerald-400"></span>
+                            </div>
+                            <span class="font-mono text-[11px] px-2.5 py-0.5 rounded-md bg-indigo-500/10 text-brand dark:text-indigo-300 font-semibold">
+                                ENTERPRISE UI/UX SYSTEM
+                            </span>
+                        </div>
+
+                        <!-- Highlight Metrics Inside Visual Card -->
+                        <div class="grid grid-cols-2 gap-3.5">
+                            <div class="p-4 rounded-2xl bg-gradient-to-br from-indigo-500/10 to-violet-500/10 border border-indigo-500/15">
+                                <div class="font-extrabold text-3xl text-brand dark:text-indigo-400">8 Yrs</div>
+                                <div class="text-xs font-medium text-slate-600 dark:text-slate-300 mt-1">UI/UX & Eng Lead</div>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-slate-50 dark:bg-deepSlate/80 border border-slate-200/70 dark:border-white/5">
+                                <div class="font-extrabold text-3xl text-slate-900 dark:text-white">MCA</div>
+                                <div class="text-xs font-medium text-slate-500 dark:text-slate-400 mt-1">Sastra University</div>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-slate-50 dark:bg-deepSlate/80 border border-slate-200/70 dark:border-white/5">
+                                <div class="font-extrabold text-2xl text-slate-900 dark:text-white">B2B & Web</div>
+                                <div class="text-xs font-medium text-slate-500 dark:text-slate-400 mt-1">Scalable Apps</div>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-emerald-500/10 border border-emerald-500/20">
+                                <div class="font-extrabold text-2xl text-emerald-700 dark:text-emerald-400">Claude AI</div>
+                                <div class="text-xs font-medium text-emerald-800/80 dark:text-emerald-300/80 mt-1">AI Workflow Cert</div>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-slate-900 text-white flex items-center justify-between gap-3">
+                            <div>
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-indigo-300">Current / Recent Role</div>
+                                <div class="font-bold text-sm mt-0.5">Engineering Lead • Persistent Systems</div>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-lg bg-white/10 font-mono text-[11px] text-emerald-300">2024–2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 1: FEATURED WORK SHOWCASE -->
+        <section id="showcase" class="space-y-10">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                <div>
+                    <span class="font-mono text-xs font-bold uppercase tracking-widest text-brand dark:text-indigo-400">01 / Featured Engagements</span>
+                    <h2 class="font-extrabold text-3xl sm:text-4xl text-slate-900 dark:text-white mt-1">Enterprise Products & Platforms</h2>
+                </div>
+                <p class="text-sm text-slate-500 dark:text-slate-400 max-w-md">
+                    Click any card to inspect the UX design approach, frontend stack, and key deliverables.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-7">
+                <!-- Card 1: Persistent Systems -->
+                <article class="group rounded-3xl bg-white dark:bg-darkCard border border-slate-200/90 dark:border-white/10 overflow-hidden hover:border-brand dark:hover:border-indigo-400 transition-all duration-300 flex flex-col justify-between shadow-sm hover:shadow-xl">
+                    <div>
+                        <div class="h-48 bg-gradient-to-br from-brand via-brandBright to-violetGlow p-6 flex flex-col justify-between text-white">
+                            <div class="flex items-center justify-between font-mono text-xs">
+                                <span class="px-2.5 py-1 rounded-full bg-white/15">OCT 2024 – JUN 2026</span>
+                                <span>01</span>
+                            </div>
+                            <div>
+                                <div class="font-mono text-[11px] uppercase tracking-wider text-indigo-100">Persistent Systems</div>
+                                <div class="font-extrabold text-2xl mt-0.5">Enterprise Web UI & Architecture</div>
+                            </div>
+                        </div>
+
+                        <div class="p-6 sm:p-7 space-y-3.5">
+                            <div class="font-mono text-xs font-semibold text-brand dark:text-indigo-400">ENGINEERING LEAD</div>
+                            <h3 class="font-bold text-xl text-slate-900 dark:text-white">
+                                End-to-End UI/UX & Scalable Frontend Delivery
+                            </h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                Led end-to-end UI/UX design, architecture discussions, interactive prototypes, reusable UI components, and frontend support using HTML, CSS, JS, Bootstrap, and Oracle APEX.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-2">
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/5 font-mono text-[11px]">Figma</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/5 font-mono text-[11px]">Oracle APEX</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/5 font-mono text-[11px]">Bootstrap & JS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-6 sm:px-7 py-4 border-t border-slate-100 dark:border-white/10 bg-slate-50/60 dark:bg-white/[0.02]">
+                        <button onclick="openProjectModal('persistent')" class="text-xs font-bold uppercase tracking-wider text-brand dark:text-indigo-400 hover:gap-2 inline-flex items-center gap-1.5 transition-all">
+                            <span>Explore Case Details</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Card 2: Swaas Systems -->
+                <article class="group rounded-3xl bg-white dark:bg-darkCard border border-slate-200/90 dark:border-white/10 overflow-hidden hover:border-brand dark:hover:border-indigo-400 transition-all duration-300 flex flex-col justify-between shadow-sm hover:shadow-xl">
+                    <div>
+                        <div class="h-48 bg-gradient-to-br from-violet-600 via-purple-700 to-slate-900 p-6 flex flex-col justify-between text-white">
+                            <div class="flex items-center justify-between font-mono text-xs">
+                                <span class="px-2.5 py-1 rounded-full bg-white/15">DEC 2019 – JUN 2024</span>
+                                <span>02</span>
+                            </div>
+                            <div>
+                                <div class="font-mono text-[11px] uppercase tracking-wider text-purple-200">Swaas Systems Pvt Ltd</div>
+                                <div class="font-extrabold text-2xl mt-0.5">Enterprise Apps & Swaas Portal</div>
+                            </div>
+                        </div>
+
+                        <div class="p-6 sm:p-7 space-y-3.5">
+                            <div class="font-mono text-xs font-semibold text-violet-600 dark:text-violet-400">SENIOR UI/UX DEVELOPER</div>
+                            <h3 class="font-bold text-xl text-slate-900 dark:text-white">
+                                User Flows, Component Kits & Corporate Website
+                            </h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                Created wireframes, user flows, prototypes, and high-fidelity UIs; built reusable frontend components; led UI validation; and designed & developed <a href="https://swaasitsolutions.com" target="_blank" rel="noopener noreferrer" class="underline text-brand dark:text-indigo-400">swaasitsolutions.com</a>.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-2">
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/5 font-mono text-[11px]">Wireframes & Flows</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/5 font-mono text-[11px]">UI Component Kit</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/5 font-mono text-[11px]">swaasitsolutions.com</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-6 sm:px-7 py-4 border-t border-slate-100 dark:border-white/10 bg-slate-50/60 dark:bg-white/[0.02]">
+                        <button onclick="openProjectModal('swaas')" class="text-xs font-bold uppercase tracking-wider text-violet-600 dark:text-violet-400 hover:gap-2 inline-flex items-center gap-1.5 transition-all">
+                            <span>Explore Case Details</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Card 3: Avon Global Solutions -->
+                <article class="group rounded-3xl bg-white dark:bg-darkCard border border-slate-200/90 dark:border-white/10 overflow-hidden hover:border-brand dark:hover:border-indigo-400 transition-all duration-300 flex flex-col justify-between shadow-sm hover:shadow-xl">
+                    <div>
+                        <div class="h-48 bg-gradient-to-br from-sky-600 via-indigo-700 to-slate-900 p-6 flex flex-col justify-between text-white">
+                            <div class="flex items-center justify-between font-mono text-xs">
+                                <span class="px-2.5 py-1 rounded-full bg-white/15">JAN 2018 – JUL 2019</span>
+                                <span>03</span>
+                            </div>
+                            <div>
+                                <div class="font-mono text-[11px] uppercase tracking-wider text-sky-200">Avon Global Solutions Pvt Ltd</div>
+                                <div class="font-extrabold text-2xl mt-0.5">Inventory, OneView & Payroll</div>
+                            </div>
+                        </div>
+
+                        <div class="p-6 sm:p-7 space-y-3.5">
+                            <div class="font-mono text-xs font-semibold text-sky-600 dark:text-sky-400">WEB DESIGNER</div>
+                            <h3 class="font-bold text-xl text-slate-900 dark:text-white">
+                                Responsive Interfaces for Business Operations
+                            </h3>
+                            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                                Designed and implemented responsive layouts and UI components for Inventory Management System, OneView, and Avon Payroll using HTML, CSS, JS, and Bootstrap with cross-browser QA.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 pt-2">
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/5 font-mono text-[11px]">Inventory System</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/5 font-mono text-[11px]">OneView</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-white/5 font-mono text-[11px]">Avon Payroll</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="px-6 sm:px-7 py-4 border-t border-slate-100 dark:border-white/10 bg-slate-50/60 dark:bg-white/[0.02]">
+                        <button onclick="openProjectModal('avon')" class="text-xs font-bold uppercase tracking-wider text-sky-600 dark:text-sky-400 hover:gap-2 inline-flex items-center gap-1.5 transition-all">
+                            <span>Explore Case Details</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECTION 2: INTERACTIVE UX & FRONTEND PILLARS -->
+        <section id="workflow" class="rounded-3xl bg-white dark:bg-darkCard border border-slate-200/90 dark:border-white/10 p-7 sm:p-11 shadow-sm space-y-8">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-100 dark:border-white/10 pb-6">
+                <div>
+                    <span class="font-mono text-xs font-bold uppercase tracking-widest text-brand dark:text-indigo-400">02 / Hybrid Value</span>
+                    <h2 class="font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1">Where Design Thinking Meets Engineering</h2>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="setPillar('design', this)" class="pillar-tab px-4 py-2 rounded-xl bg-brand text-white font-semibold text-xs transition-all">
+                        UI/UX & Systems
+                    </button>
+                    <button onclick="setPillar('frontend', this)" class="pillar-tab px-4 py-2 rounded-xl bg-slate-100 dark:bg-white/5 text-slate-600 dark:text-slate-300 font-semibold text-xs transition-all">
+                        Frontend & APEX
+                    </button>
+                    <button onclick="setPillar('ai', this)" class="pillar-tab px-4 py-2 rounded-xl bg-slate-100 dark:bg-white/5 text-slate-600 dark:text-slate-300 font-semibold text-xs transition-all">
+                        AI-Assisted Workflows
+                    </button>
+                </div>
+            </div>
+
+            <div id="pillarContent" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <!-- Populated via JS -->
+            </div>
+        </section>
+
+        <!-- SECTION 3: CAREER TIMELINE -->
+        <section id="experience" class="space-y-8">
+            <div>
+                <span class="font-mono text-xs font-bold uppercase tracking-widest text-brand dark:text-indigo-400">03 / Career Track Record</span>
+                <h2 class="font-extrabold text-3xl sm:text-4xl text-slate-900 dark:text-white mt-1">8 Years of Experience</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-7 rounded-3xl bg-white dark:bg-darkCard border border-slate-200/90 dark:border-white/10 space-y-3">
+                    <div class="font-mono text-xs font-bold text-brand dark:text-indigo-400">OCT 2024 – JUN 2026</div>
+                    <h3 class="font-bold text-xl text-slate-900 dark:text-white">Engineering Lead</h3>
+                    <div class="text-sm font-semibold text-slate-500 dark:text-slate-400">Persistent Systems</div>
+                    <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed pt-1">
+                        Led end-to-end UI/UX design, architecture discussions, interactive prototypes, reusable UI components, and frontend implementation using HTML, CSS, JavaScript, Bootstrap, and Oracle APEX.
+                    </p>
+                </div>
+
+                <div class="p-7 rounded-3xl bg-white dark:bg-darkCard border border-slate-200/90 dark:border-white/10 space-y-3">
+                    <div class="font-mono text-xs font-bold text-violet-600 dark:text-violet-400">DEC 2019 – JUN 2024</div>
+                    <h3 class="font-bold text-xl text-slate-900 dark:text-white">Senior UI/UX Developer</h3>
+                    <div class="text-sm font-semibold text-slate-500 dark:text-slate-400">Swaas Systems Pvt Ltd</div>
+                    <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed pt-1">
+                        Created wireframes, user flows, prototypes, and high-fidelity UIs; developed reusable UI components; led UI validation; and created the corporate website (<a href="https://swaasitsolutions.com" target="_blank" rel="noopener noreferrer" class="underline text-brand dark:text-indigo-400">swaasitsolutions.com</a>).
+                    </p>
+                </div>
+
+                <div class="p-7 rounded-3xl bg-white dark:bg-darkCard border border-slate-200/90 dark:border-white/10 space-y-3">
+                    <div class="font-mono text-xs font-bold text-sky-600 dark:text-sky-400">JAN 2018 – JUL 2019</div>
+                    <h3 class="font-bold text-xl text-slate-900 dark:text-white">Web Designer</h3>
+                    <div class="text-sm font-semibold text-slate-500 dark:text-slate-400">Avon Global Solutions Pvt Ltd</div>
+                    <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed pt-1">
+                        Designed and built responsive business interfaces for Inventory Management System, OneView, and Avon Payroll using HTML, CSS, JavaScript, and Bootstrap with cross-browser QA.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: SKILLS, HIGHER EDUCATION & CERTIFICATIONS (NO SCHOOL EDUCATION) -->
+        <section id="skills" class="grid grid-cols-1 lg:grid-cols-12 gap-7">
+            <!-- Skills Matrix (8 cols) -->
+            <div class="lg:col-span-8 rounded-3xl bg-white dark:bg-darkCard border border-slate-200/90 dark:border-white/10 p-7 sm:p-9 space-y-6">
+                <div>
+                    <span class="font-mono text-xs font-bold uppercase tracking-widest text-brand dark:text-indigo-400">04 / Capabilities</span>
+                    <h2 class="font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1">Skills & Toolstack</h2>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 text-xs">
+                    <div class="p-4 rounded-2xl bg-slate-50 dark:bg-deepSlate/70 border border-slate-200/60 dark:border-white/5 space-y-2.5">
+                        <div class="font-mono font-bold text-brand dark:text-indigo-400">UI/UX & PROTOTYPING</div>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">User Research</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">Wireframing</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">Interactive Prototyping</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">User Flows & IA</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">Journey Mapping</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">Usability Testing</span>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-slate-50 dark:bg-deepSlate/70 border border-slate-200/60 dark:border-white/5 space-y-2.5">
+                        <div class="font-mono font-bold text-violet-600 dark:text-violet-400">DESIGN TOOLS & SYSTEMS</div>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">Figma</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">Adobe XD</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">Photoshop & Illustrator</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">Design Systems</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">Reusable UI Components</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">Developer Handoff</span>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-slate-50 dark:bg-deepSlate/70 border border-slate-200/60 dark:border-white/5 space-y-2.5">
+                        <div class="font-mono font-bold text-sky-600 dark:text-sky-400">FRONTEND & PLATFORMS</div>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">HTML5 & CSS3</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">JavaScript</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">Bootstrap</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">React.js & Angular</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">Oracle APEX</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">API Integration</span>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-slate-50 dark:bg-deepSlate/70 border border-slate-200/60 dark:border-white/5 space-y-2.5">
+                        <div class="font-mono font-bold text-emerald-600 dark:text-emerald-400">LEADERSHIP & AI WORKFLOWS</div>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">Engineering Leadership</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">Agile / Scrum</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">Claude AI & Claude Design</span>
+                            <span class="px-2.5 py-1 rounded-lg bg-white dark:bg-darkCard border border-slate-200 dark:border-white/10">GitHub Copilot</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Degrees & Certifications Only (4 cols) -->
+            <div class="lg:col-span-4 rounded-3xl bg-white dark:bg-darkCard border border-slate-200/90 dark:border-white/10 p-7 sm:p-8 flex flex-col justify-between space-y-6">
+                <div class="space-y-5">
+                    <div class="font-mono text-xs font-bold uppercase tracking-widest text-brand dark:text-indigo-400">DEGREES & CERTIFICATIONS</div>
+
+                    <div class="p-4 rounded-2xl bg-slate-50 dark:bg-deepSlate/70 border border-slate-200/60 dark:border-white/5">
+                        <div class="font-bold text-sm text-slate-900 dark:text-white">Master of Computer Applications (MCA)</div>
+                        <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Sastra University • Thanjavur (2015)</div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-slate-50 dark:bg-deepSlate/70 border border-slate-200/60 dark:border-white/5">
+                        <div class="font-bold text-sm text-slate-900 dark:text-white">Bachelor of Computer Applications (BCA)</div>
+                        <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">University of Madras • Chennai (2012)</div>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 space-y-1">
+                        <div class="font-bold text-sm text-slate-900 dark:text-white">Claude AI, Claude Code & Claude Design</div>
+                        <a href="http://ude.my/UC-98478ae0-0eb1-44a9-a3e0-e9c0332a315a" target="_blank" rel="noopener noreferrer" class="font-mono text-xs text-brand dark:text-indigo-400 hover:underline inline-block">
+                            Verify Udemy Certificate ↗
+                        </a>
+                    </div>
+
+                    <div class="p-4 rounded-2xl bg-slate-50 dark:bg-deepSlate/70 border border-slate-200/60 dark:border-white/5">
+                        <div class="font-bold text-sm text-slate-900 dark:text-white">1.6 Years Training in .NET Technologies</div>
+                        <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Software Development, DB & Testing</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT FOOTER -->
+        <footer id="contact" class="rounded-3xl bg-slate-900 text-white p-8 sm:p-14 border border-white/10 shadow-2xl">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 space-y-3">
+                    <span class="font-mono text-xs uppercase tracking-widest text-indigo-400">Let’s Collaborate</span>
+                    <h2 class="font-extrabold text-3xl sm:text-4xl leading-tight">
+                        Looking for a Senior UI/UX Designer & Engineering Lead?
+                    </h2>
+                    <p class="text-slate-300 text-sm sm:text-base max-w-xl">
+                        Based in Chennai, Tamil Nadu. Reach out via email, phone, or LinkedIn for product design leadership, design systems, and frontend architecture roles.
+                    </p>
+                </div>
+
+                <div class="lg:col-span-5 space-y-3">
+                    <button onclick="copyContact('praveenkarthik05@gmail.com', 'Email')" class="w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-brand to-violetGlow font-bold text-sm hover:opacity-95 transition-opacity flex items-center justify-between">
+                        <span>praveenkarthik05@gmail.com</span>
+                        <i data-lucide="copy" class="w-4 h-4"></i>
+                    </button>
+                    <button onclick="copyContact('+91-9095586867', 'Phone')" class="w-full py-3.5 px-5 rounded-2xl bg-white/10 hover:bg-white/15 font-mono text-xs sm:text-sm transition-colors flex items-center justify-between">
+                        <span>+91-9095586867</span>
+                        <i data-lucide="phone" class="w-4 h-4 text-indigo-300"></i>
+                    </button>
+                    <a href="https://linkedin.com/in/praveenkarthikrajendran05" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-5 rounded-2xl bg-white/10 hover:bg-white/15 font-mono text-xs sm:text-sm transition-colors flex items-center justify-between">
+                        <span>linkedin.com/in/praveenkarthikrajendran05</span>
+                        <i data-lucide="arrow-up-right" class="w-4 h-4 text-indigo-300"></i>
+                    </a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- PROJECT MODAL -->
+    <div id="projectModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm">
+        <div class="bg-white dark:bg-darkCard border border-slate-200 dark:border-white/15 rounded-3xl max-w-xl w-full p-6 sm:p-8 relative shadow-2xl">
+            <button onclick="closeProjectModal()" aria-label="Close modal" class="absolute top-5 right-5 p-2 rounded-xl bg-slate-100 dark:bg-white/10 hover:bg-slate-200 dark:hover:bg-white/20">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+            <div id="projectModalBody" class="space-y-4"></div>
+        </div>
+    </div>
+
+    <!-- TOAST -->
+    <div id="copyToast" class="fixed bottom-6 right-6 z-50 translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="px-4 py-3 rounded-2xl bg-slate-900 text-white border border-indigo-400/40 font-mono text-xs shadow-xl flex items-center gap-2">
+            <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+            <span id="copyToastMsg">Copied!</span>
+        </div>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        // Theme Switcher
+        document.getElementById('themeToggle').addEventListener('click', () => {
+            document.documentElement.classList.toggle('dark');
+        });
+
+        // Interactive Pillars Switcher
+        const pillars = {
+            design: {
+                badge: 'UI/UX DESIGN & DESIGN SYSTEMS',
+                title: 'User-Centric Workflows & Reusable Component Kits',
+                desc: 'Translating business requirements into user flows, wireframes, interactive Figma prototypes, and scalable UI component libraries with strong accessibility and visual consistency.',
+                items: ['User Research, Wireframing & Journey Mapping', 'Figma & Adobe Creative Suite Component Libraries', 'Design Reviews, Usability Testing & Developer Handoff'],
+                boxTitle: 'Figma → Design Standards',
+                boxSub: 'Consistent Typography, Color & Reusable UI'
+            },
+            frontend: {
+                badge: 'FRONTEND & ENTERPRISE ENGINEERING',
+                title: 'Responsive Web & Oracle APEX Execution',
+                desc: 'Bridging UX design directly with engineering execution across HTML5, CSS3, JavaScript, Bootstrap, React.js, Angular, and Oracle APEX with cross-browser compatibility.',
+                items: ['Responsive Layouts & Cross-Browser Compatibility', 'HTML5, CSS3, JavaScript, Bootstrap & Oracle APEX', 'Architecture Discussions & Code/Design Alignment'],
+                boxTitle: 'Responsive Production UI',
+                boxSub: 'HTML • CSS • JS • Bootstrap • React • Angular • APEX'
+            },
+            ai: {
+                badge: 'AI-ASSISTED DESIGN & DEVELOPMENT',
+                title: 'Faster Ideation & Workflow Optimization',
+                desc: 'Leveraging modern AI tools—including Claude AI, Claude Code, Claude Design, and GitHub Copilot—to accelerate research synthesis, design exploration, and frontend prototyping.',
+                items: ['AI-Assisted Design Ideation & Research', 'Faster Prototyping & Workflow Optimization', 'Certified in Claude AI & Claude Design'],
+                boxTitle: 'AI-Accelerated Product Delivery',
+                boxSub: 'Claude AI • Claude Design • GitHub Copilot'
+            }
+        };
+
+        function setPillar(key, btnEl) {
+            if (btnEl) {
+                document.querySelectorAll('.pillar-tab').forEach(b => {
+                    b.classList.remove('bg-brand', 'text-white');
+                    b.classList.add('bg-slate-100', 'dark:bg-white/5', 'text-slate-600', 'dark:text-slate-300');
+                });
+                btnEl.classList.remove('bg-slate-100', 'dark:bg-white/5', 'text-slate-600', 'dark:text-slate-300');
+                btnEl.classList.add('bg-brand', 'text-white');
+            }
+            const p = pillars[key];
+            document.getElementById('pillarContent').innerHTML = `
+                <div class="lg:col-span-7 space-y-3.5">
+                    <span class="font-mono text-xs font-bold text-brand dark:text-indigo-400">${p.badge}</span>
+                    <h3 class="font-extrabold text-2xl text-slate-900 dark:text-white">${p.title}</h3>
+                    <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">${p.desc}</p>
+                    <ul class="space-y-2 pt-2 text-sm font-medium text-slate-700 dark:text-slate-200">
+                        ${p.items.map(i => `<li class="flex items-center gap-2"><span class="text-brand dark:text-indigo-400 font-bold">✓</span><span>${i}</span></li>`).join('')}
+                    </ul>
+                </div>
+                <div class="lg:col-span-5">
+                    <div class="rounded-2xl bg-gradient-to-br from-slate-900 to-indigo-950 text-white p-7 space-y-4 border border-white/10">
+                        <div class="font-mono text-[11px] text-indigo-300 uppercase">8-Year Hybrid Advantage</div>
+                        <div class="font-extrabold text-2xl">${p.boxTitle}</div>
+                        <div class="text-xs font-mono text-slate-300">${p.boxSub}</div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Project Details Modal
+        const projectDetails = {
+            persistent: {
+                tag: 'PERSISTENT SYSTEMS • ENGINEERING LEAD (OCT 2024 – JUN 2026)',
+                title: 'Enterprise Web Applications & Architecture',
+                body: 'Led end-to-end UI/UX design activities and architecture discussions for enterprise web applications. Designed user-centric interfaces, responsive layouts, reusable UI components, and interactive prototypes, while supporting frontend development using HTML, CSS, JavaScript, Bootstrap, and Oracle APEX.'
+            },
+            swaas: {
+                tag: 'SWAAS SYSTEMS PVT LTD • SENIOR UI/UX DEVELOPER (DEC 2019 – JUN 2024)',
+                title: 'Enterprise Applications & Swaas Corporate Website',
+                body: 'Created wireframes, user flows, prototypes, and high-fidelity UI designs; developed reusable UI components using HTML, CSS, JavaScript, and Bootstrap; led UI validation and design reviews; and created the corporate website (swaasitsolutions.com).'
+            },
+            avon: {
+                tag: 'AVON GLOBAL SOLUTIONS PVT LTD • WEB DESIGNER (JAN 2018 – JUL 2019)',
+                title: 'Inventory Management System, OneView & Avon Payroll',
+                body: 'Designed and developed responsive web interfaces for Inventory Management System, OneView, and Avon Payroll using HTML, CSS, JavaScript, and Bootstrap, ensuring visual consistency, intuitive navigation, and cross-browser compatibility.'
+            }
+        };
+
+        function openProjectModal(key) {
+            const item = projectDetails[key];
+            document.getElementById('projectModalBody').innerHTML = `
+                <span class="font-mono text-xs font-bold text-brand dark:text-indigo-400">${item.tag}</span>
+                <h3 class="font-extrabold text-2xl text-slate-900 dark:text-white">${item.title}</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${item.body}</p>
+            `;
+            const m = document.getElementById('projectModal');
+            m.classList.remove('hidden');
+            m.classList.add('flex');
+        }
+
+        function closeProjectModal() {
+            const m = document.getElementById('projectModal');
+            m.classList.add('hidden');
+            m.classList.remove('flex');
+        }
+
+        document.getElementById('projectModal').addEventListener('click', (e) => {
+            if (e.target.id === 'projectModal') closeProjectModal();
+        });
+
+        setPillar('design', null);
+
+        // Clipboard Copy
+        function copyContact(val, label) {
+            const temp = document.createElement('input');
+            temp.value = val;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+
+            const toast = document.getElementById('copyToast');
+            document.getElementById('copyToastMsg').textContent = `Copied ${label}: ${val}`;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            setTimeout(() => toast.classList.add('translate-y-24', 'opacity-0'), 2600);
+        }
+    </script>
+</body>
+</html>
